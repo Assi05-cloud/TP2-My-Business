@@ -1,0 +1,9 @@
+Nom: My Business
+Utilisateur cible: les personnes qui sont à la recherche d'idées de business
+Objectif:
+Faciliter la recherche d'idée de business.
+Fonctionnalité:
+Bouton pour avoir une idée sur la page d'acceuil, le clique affiche une modal avec une idée de buissness;
+Bouton pour idée suivante dans la modal qui apparait aprés avoir cliquer sur le premier bouton;
+Bouton + pour enregistrer l'idée dans la modal et les idées enregistrer seront afficher sur la page d'acceuil.
+
